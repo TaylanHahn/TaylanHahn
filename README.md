@@ -1,13 +1,13 @@
 ### Taylan Hahn, 26 anos
 <p align="left"> 
-  <strong> - Cursando Sistemas para Internet no IFRS (Instituto Federal do Rio Grande do Sul)</strong><br>
-  - Formado em Desenvolvimento Web Full-Stack no IOS (Instituto da Oportunidade Social)<br>
+  <strong> - Cursando Sistemas para Internet no IFRS</strong><br>
+  - Formado em Desenvolvimento Web Full Stack no Instituto Percorre<br>
   - Certificado no <i>Bootcamp CI&T e dio.me | Backend com JAVA & AWS</i><br>
   <strong> - Foco em aprender linguagens de programação e frameworks para desenvolver sistemas e aplicações.</strong><br>
   - Também possuo habilidades em web design e o uso de ferramentas relacionadas.<br>
 </p>
 
-<p align="left">🎯 <strong>Objetivo maior:</strong> Usar códigos em cooperação para um mundo melhor!</p>
+<p align="left">🎯 <strong>Propósito:</strong> Usar códigos em cooperação para um futuro inovador!</p>
 
 <p align="left">💜 Navegue à vontade pelo meu perfil.</p>
 
@@ -38,7 +38,7 @@
 ![Discord.js](https://img.shields.io/badge/discord.js-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**Versionamento & Build**
+**Versionamento e Infraestrutura**
 
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
@@ -68,8 +68,7 @@
  
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-FE7A16.svg?style=for-the-badge&logo=Eclipse&logoColor=white)
-![Insomnia](https://img.shields.io/badge/Insomnia-5849be?style=for-the-badge&logo=Insomnia&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity_IDE-4285F4?style=for-the-badge&logo=google&logoColor=white)![Insomnia](https://img.shields.io/badge/Insomnia-5849be?style=for-the-badge&logo=Insomnia&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=Swagger&logoColor=white)
 ![Drawio](https://img.shields.io/badge/drawio-%23F08705?style=for-the-badge&logo=diagrams.net&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
